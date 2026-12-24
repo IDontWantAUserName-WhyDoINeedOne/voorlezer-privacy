@@ -10,7 +10,7 @@
     "punten": [
       [
         "Voorlezen:",
-        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (de spraakfunctie van Chrome). Sommige stemmen van Google werken online; dan gaat de tekst naar Google zoals bij elke andere toepassing die die stem gebruikt. Je kiest de stem zelf in de balk."
+        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (bijvoorbeeld een stem van Windows, ChromeOS of macOS, die Chrome doorgeeft). Sommige stemmen van Google werken online; dan gaat de tekst naar Google zoals bij elke andere toepassing die die stem gebruikt. Je kiest de stem zelf in de balk."
       ],
       [
         "Pdf's:",
@@ -44,7 +44,7 @@
     "punten": [
       [
         "Lecture :",
-        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (la synthèse vocale de Chrome). Certaines voix de Google fonctionnent en ligne ; le texte est alors envoyé à Google, comme pour toute autre application qui utilise cette voix. Vous choisissez vous-même la voix dans la barre."
+        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (par exemple une voix de Windows, ChromeOS ou macOS, transmise par Chrome). Certaines voix de Google fonctionnent en ligne ; le texte est alors envoyé à Google, comme pour toute autre application qui utilise cette voix. Vous choisissez vous-même la voix dans la barre."
       ],
       [
         "PDF :",
@@ -78,7 +78,7 @@
     "punten": [
       [
         "Reading aloud:",
-        "the text you have read aloud goes to the voice of your own device (Chrome's speech feature). Some Google voices work online; the text then goes to Google, as with any other application that uses that voice. You choose the voice yourself in the toolbar."
+        "the text you have read aloud goes to the voice of your own device (for example a Windows, ChromeOS or macOS voice, passed on by Chrome). Some Google voices work online; the text then goes to Google, as with any other application that uses that voice. You choose the voice yourself in the toolbar."
       ],
       [
         "PDFs:",
@@ -112,7 +112,7 @@
     "punten": [
       [
         "Vorlesen:",
-        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (die Sprachausgabe von Chrome). Einige Stimmen von Google arbeiten online; dann geht der Text an Google, wie bei jeder anderen Anwendung, die diese Stimme nutzt. Sie wählen die Stimme selbst in der Leiste."
+        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (zum Beispiel eine Stimme von Windows, ChromeOS oder macOS, die Chrome weitergibt). Einige Stimmen von Google arbeiten online; dann geht der Text an Google, wie bei jeder anderen Anwendung, die diese Stimme nutzt. Sie wählen die Stimme selbst in der Leiste."
       ],
       [
         "PDFs:",
@@ -146,7 +146,7 @@
     "punten": [
       [
         "Lectura en voz alta:",
-        "el texto que hace leer va a la voz de su propio dispositivo (la función de voz de Chrome). Algunas voces de Google funcionan en línea; en ese caso el texto va a Google, como con cualquier otra aplicación que use esa voz. Usted elige la voz en la barra."
+        "el texto que hace leer va a la voz de su propio dispositivo (por ejemplo una voz de Windows, ChromeOS o macOS, que Chrome transmite). Algunas voces de Google funcionan en línea; en ese caso el texto va a Google, como con cualquier otra aplicación que use esa voz. Usted elige la voz en la barra."
       ],
       [
         "PDF:",
