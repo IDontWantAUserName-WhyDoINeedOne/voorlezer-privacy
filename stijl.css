@@ -1,0 +1,19 @@
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; font-display: swap; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; font-display: swap; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); }
+:root { --nacht: #101D36; --tekst: #1C2433; --achtergrond: #F5F6F8; --gedempt: #474F61; --rand: #9AA2B4; --amber: #F7A600; --link: #1D47A8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--achtergrond); color: var(--tekst); font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5; }
+header.band { background: var(--nacht); color: #fff; padding: 18px 24px; font-weight: 700; }
+header.band span { color: var(--amber); }
+main { max-width: 640px; margin: 0 auto; padding: 32px 24px 48px; overflow-wrap: anywhere; }
+h1 { font-size: 32px; line-height: 1.2; margin: 8px 0 8px; }
+h2 { font-size: 17px; margin: 28px 0 8px; }
+ul { padding-left: 20px; margin: 0; }
+li { margin: 6px 0; }
+a { color: var(--link); }
+a:focus-visible { outline: 3px solid var(--nacht); outline-offset: 2px; border-radius: 4px; }
+nav.talen { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+nav.talen a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px; border: 1px solid var(--rand); color: var(--tekst); text-decoration: none; font-size: 14px; background: #fff; }
+nav.talen a[aria-current="page"] { background: var(--nacht); border-color: var(--nacht); color: #fff; }
+.klein { font-size: 14px; color: var(--gedempt); }

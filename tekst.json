@@ -1,0 +1,172 @@
+{
+  "nl": {
+    "titel": "Privacy · Voorlezer voor pdf en tekst",
+    "talen": "Taal",
+    "h1": "Privacy bij Voorlezer voor pdf en tekst",
+    "intro": "Voorlezer voor pdf en tekst is een extensie voor Google Chrome die tekst, pdf's en afbeeldingen voorleest. Hier lees je wat de extensie met je gegevens doet.",
+    "verzamelt": "Wat de extensie verzamelt",
+    "niets": "Niets. De extensie verzamelt geen persoonsgegevens, houdt niet bij welke websites je bezoekt en stuurt niets naar de maker of naar iemand anders. Er is geen account, geen reclame en geen analyse van gebruik.",
+    "toestel": "Wat er op je toestel gebeurt",
+    "punten": [
+      [
+        "Voorlezen:",
+        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (de spraakfunctie van Chrome). Sommige stemmen van Google werken online; dan gaat de tekst naar Google zoals bij elke andere toepassing die die stem gebruikt. Je kiest de stem zelf in de balk."
+      ],
+      [
+        "Pdf's:",
+        "een pdf op een website die je in de instellingen toestond, haalt de extensie op bij die website zelf, met je bestaande sessie, om hem in de eigen viewer te tonen. Een pdf die je zelf opent, blijft op je toestel."
+      ],
+      [
+        "Tekst in afbeeldingen:",
+        "wordt op je toestel herkend. De herkenning zit in de extensie zelf. Moet de afbeelding daarvoor opnieuw opgehaald worden, dan enkel bij de website zelf, en enkel op een website die je toestond."
+      ],
+      [
+        "Instellingen:",
+        "de websites die je toestond, je uitspraaklijst, de gekozen stem en de plaats van de balk worden op je toestel opgeslagen (in de opslag van Chrome en van de website). Ze verlaten je toestel niet. Verwijder je de extensie, dan verdwijnen ze."
+      ]
+    ],
+    "toegang": "Toegang tot websites",
+    "toegangTekst": "De extensie vraagt enkel toegang tot een website als je die zelf toevoegt in de instellingen, of als je op een pagina op het icoon klikt, rechtsklikt of een sneltoets gebruikt. Dan leest ze de tekst van die pagina, om ze voor te lezen. Die tekst wordt nergens opgeslagen of verstuurd.",
+    "beheerd": "Beheerde toestellen",
+    "beheerdTekst": "Op een toestel van een organisatie kan de beheerder de instellingen vastleggen via de Google Admin-console. De extensie stuurt ook dan niets naar de beheerder of naar de maker.",
+    "contact": "Contact",
+    "contactTekst": "Vragen over deze verklaring: mail naar",
+    "datum": "Laatst bijgewerkt op 24 december 2026."
+  },
+  "fr": {
+    "titel": "Confidentialité · Lecteur PDF et texte",
+    "talen": "Langue",
+    "h1": "Confidentialité de Lecteur PDF et texte",
+    "intro": "Lecteur PDF et texte est une extension pour Google Chrome qui lit à voix haute du texte, des PDF et des images. Cette page explique ce que l'extension fait de vos données.",
+    "verzamelt": "Ce que l'extension collecte",
+    "niets": "Rien. L'extension ne collecte aucune donnée personnelle, ne garde pas de trace des sites web que vous visitez et n'envoie rien à son créateur ni à personne d'autre. Il n'y a pas de compte, pas de publicité et pas d'analyse d'utilisation.",
+    "toestel": "Ce qui se passe sur votre appareil",
+    "punten": [
+      [
+        "Lecture :",
+        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (la synthèse vocale de Chrome). Certaines voix de Google fonctionnent en ligne ; le texte est alors envoyé à Google, comme pour toute autre application qui utilise cette voix. Vous choisissez vous-même la voix dans la barre."
+      ],
+      [
+        "PDF :",
+        "un PDF sur un site web que vous avez autorisé dans les paramètres est récupéré par l'extension auprès de ce site lui-même, avec votre session existante, pour l'afficher dans sa propre visionneuse. Un PDF que vous ouvrez vous-même reste sur votre appareil."
+      ],
+      [
+        "Texte dans les images :",
+        "il est reconnu sur votre appareil. La reconnaissance fait partie de l'extension elle-même. Si l'image doit être récupérée une nouvelle fois pour cela, c'est uniquement auprès du site lui-même, et uniquement sur un site que vous avez autorisé."
+      ],
+      [
+        "Paramètres :",
+        "les sites web que vous avez autorisés, votre liste de prononciation, la voix choisie et la position de la barre sont enregistrés sur votre appareil (dans le stockage de Chrome et du site web). Ils ne quittent pas votre appareil. Si vous supprimez l'extension, ils disparaissent."
+      ]
+    ],
+    "toegang": "Accès aux sites web",
+    "toegangTekst": "L'extension ne demande l'accès à un site web que si vous l'ajoutez vous-même dans les paramètres, ou si, sur une page, vous cliquez sur l'icône, faites un clic droit ou utilisez un raccourci clavier. Elle lit alors le texte de cette page pour le lire à voix haute. Ce texte n'est enregistré ni envoyé nulle part.",
+    "beheerd": "Appareils gérés",
+    "beheerdTekst": "Sur un appareil d'une organisation, l'administrateur peut fixer les paramètres via la console d'administration Google. Même dans ce cas, l'extension n'envoie rien à l'administrateur ni à son créateur.",
+    "contact": "Contact",
+    "contactTekst": "Des questions sur cette déclaration ? Écrivez à",
+    "datum": "Dernière mise à jour : 24 décembre 2026."
+  },
+  "en": {
+    "titel": "Privacy · PDF and Text Reader",
+    "talen": "Language",
+    "h1": "PDF and Text Reader privacy policy",
+    "intro": "PDF and Text Reader is a Google Chrome extension that reads text, PDFs and images aloud. This page explains what the extension does with your data.",
+    "verzamelt": "What the extension collects",
+    "niets": "Nothing. The extension does not collect any personal data, does not keep track of the websites you visit and does not send anything to the developer or to anyone else. There is no account, no advertising and no usage analytics.",
+    "toestel": "What happens on your device",
+    "punten": [
+      [
+        "Reading aloud:",
+        "the text you have read aloud goes to the voice of your own device (Chrome's speech feature). Some Google voices work online; the text then goes to Google, as with any other application that uses that voice. You choose the voice yourself in the toolbar."
+      ],
+      [
+        "PDFs:",
+        "a PDF on a website you allowed in the settings is fetched by the extension from that website itself, with your existing session, to show it in its own viewer. A PDF you open yourself stays on your device."
+      ],
+      [
+        "Text in images:",
+        "is recognised on your device. The recognition is built into the extension itself. If the image has to be fetched again for this, it is only fetched from the website itself, and only on a website you allowed."
+      ],
+      [
+        "Settings:",
+        "the websites you allowed, your pronunciation list, the chosen voice and the position of the toolbar are saved on your device (in the storage of Chrome and of the website). They do not leave your device. If you remove the extension, they are deleted."
+      ]
+    ],
+    "toegang": "Access to websites",
+    "toegangTekst": "The extension only asks for access to a website if you add it yourself in the settings, or if you click the icon on a page, right-click or use a keyboard shortcut. It then reads the text of that page in order to read it aloud. That text is not saved or sent anywhere.",
+    "beheerd": "Managed devices",
+    "beheerdTekst": "On a device of an organisation, the administrator can set the settings through the Google Admin console. Even then, the extension sends nothing to the administrator or to the developer.",
+    "contact": "Contact",
+    "contactTekst": "Questions about this policy: email",
+    "datum": "Last updated on 24 December 2026."
+  },
+  "de": {
+    "titel": "Datenschutz · Vorleser für PDF und Text",
+    "talen": "Sprache",
+    "h1": "Datenschutz bei Vorleser für PDF und Text",
+    "intro": "Vorleser für PDF und Text ist eine Erweiterung für Google Chrome, die Texte, PDFs und Bilder vorliest. Hier erfahren Sie, was die Erweiterung mit Ihren Daten macht.",
+    "verzamelt": "Was die Erweiterung erfasst",
+    "niets": "Nichts. Die Erweiterung erfasst keine personenbezogenen Daten, verfolgt nicht, welche Websites Sie besuchen, und sendet nichts an den Entwickler oder an andere. Es gibt kein Konto, keine Werbung und keine Nutzungsanalyse.",
+    "toestel": "Was auf Ihrem Gerät geschieht",
+    "punten": [
+      [
+        "Vorlesen:",
+        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (die Sprachausgabe von Chrome). Einige Stimmen von Google arbeiten online; dann geht der Text an Google, wie bei jeder anderen Anwendung, die diese Stimme nutzt. Sie wählen die Stimme selbst in der Leiste."
+      ],
+      [
+        "PDFs:",
+        "ein PDF auf einer Website, die Sie in den Einstellungen erlaubt haben, holt die Erweiterung bei dieser Website selbst ab, mit Ihrer bestehenden Sitzung, um es im eigenen Betrachter anzuzeigen. Ein PDF, das Sie selbst öffnen, bleibt auf Ihrem Gerät."
+      ],
+      [
+        "Text in Bildern:",
+        "wird auf Ihrem Gerät erkannt. Die Erkennung ist Teil der Erweiterung selbst. Muss das Bild dafür erneut abgerufen werden, dann nur bei der Website selbst und nur auf einer Website, die Sie erlaubt haben."
+      ],
+      [
+        "Einstellungen:",
+        "die Websites, die Sie erlaubt haben, Ihre Aussprachliste, die gewählte Stimme und die Position der Leiste werden auf Ihrem Gerät gespeichert (im Speicher von Chrome und der Website). Sie verlassen Ihr Gerät nicht. Wenn Sie die Erweiterung entfernen, werden sie gelöscht."
+      ]
+    ],
+    "toegang": "Zugriff auf Websites",
+    "toegangTekst": "Die Erweiterung fragt nur dann nach Zugriff auf eine Website, wenn Sie diese selbst in den Einstellungen hinzufügen oder auf einer Seite auf das Symbol klicken, mit der rechten Maustaste klicken oder ein Tastenkürzel verwenden. Dann liest sie den Text dieser Seite, um ihn vorzulesen. Dieser Text wird nirgends gespeichert oder gesendet.",
+    "beheerd": "Verwaltete Geräte",
+    "beheerdTekst": "Auf einem Gerät einer Organisation kann der Administrator die Einstellungen über die Google Admin-Konsole festlegen. Auch dann sendet die Erweiterung nichts an den Administrator oder an den Entwickler.",
+    "contact": "Kontakt",
+    "contactTekst": "Fragen zu dieser Erklärung: schreiben Sie an",
+    "datum": "Zuletzt aktualisiert am 24. Dezember 2026."
+  },
+  "es": {
+    "titel": "Privacidad · Lector de PDF y texto",
+    "talen": "Idioma",
+    "h1": "Privacidad de Lector de PDF y texto",
+    "intro": "Lector de PDF y texto es una extensión para Google Chrome que lee en voz alta textos, PDF e imágenes. Aquí puede leer qué hace la extensión con sus datos.",
+    "verzamelt": "Qué recopila la extensión",
+    "niets": "Nada. La extensión no recopila datos personales, no registra qué sitios web visita y no envía nada al desarrollador ni a nadie más. No hay cuenta, ni publicidad, ni análisis de uso.",
+    "toestel": "Qué ocurre en su dispositivo",
+    "punten": [
+      [
+        "Lectura en voz alta:",
+        "el texto que hace leer va a la voz de su propio dispositivo (la función de voz de Chrome). Algunas voces de Google funcionan en línea; en ese caso el texto va a Google, como con cualquier otra aplicación que use esa voz. Usted elige la voz en la barra."
+      ],
+      [
+        "PDF:",
+        "un PDF en un sitio web que usted permitió en la configuración lo descarga la extensión desde ese mismo sitio, con su sesión actual, para mostrarlo en su propio visor. Un PDF que usted abre se queda en su dispositivo."
+      ],
+      [
+        "Texto en imágenes:",
+        "se reconoce en su dispositivo. El reconocimiento está incluido en la propia extensión. Si para ello hay que descargar la imagen de nuevo, solo se hace desde el propio sitio web, y solo en un sitio que usted permitió."
+      ],
+      [
+        "Configuración:",
+        "los sitios web que permitió, su lista de pronunciación, la voz elegida y la posición de la barra se guardan en su dispositivo (en el almacenamiento de Chrome y del sitio web). No salen de su dispositivo. Si elimina la extensión, desaparecen."
+      ]
+    ],
+    "toegang": "Acceso a sitios web",
+    "toegangTekst": "La extensión solo pide acceso a un sitio web si usted lo añade en la configuración, o si en una página hace clic en el icono, hace clic con el botón derecho o usa un atajo de teclado. Entonces lee el texto de esa página para leerlo en voz alta. Ese texto no se guarda ni se envía a ningún sitio.",
+    "beheerd": "Dispositivos gestionados",
+    "beheerdTekst": "En un dispositivo de una organización, el administrador puede fijar la configuración mediante la Consola de administración de Google. Incluso entonces, la extensión no envía nada al administrador ni al desarrollador.",
+    "contact": "Contacto",
+    "contactTekst": "Preguntas sobre esta declaración: escriba a",
+    "datum": "Última actualización: 24 de diciembre de 2026."
+  }
+}
