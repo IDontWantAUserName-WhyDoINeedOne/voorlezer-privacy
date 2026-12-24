@@ -10,7 +10,7 @@
     "punten": [
       [
         "Voorlezen:",
-        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (bijvoorbeeld een stem van Windows, ChromeOS of macOS, die Chrome doorgeeft). Sommige stemmen van Google werken online; dan gaat de tekst naar Google zoals bij elke andere toepassing die die stem gebruikt. Je kiest de stem zelf in de balk."
+        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (bijvoorbeeld een stem van Windows, ChromeOS of macOS, die Chrome doorgeeft). Sommige stemmen werken online, zoals een deel van de stemmen van Google. De extensie gebruikt die enkel als je dat zelf aanzet in de instellingen; dan gaat de tekst naar de aanbieder van die stem. Standaard blijft de tekst op je toestel. Je kiest de stem zelf in de balk."
       ],
       [
         "Pdf's:",
@@ -44,7 +44,7 @@
     "punten": [
       [
         "Lecture :",
-        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (par exemple une voix de Windows, ChromeOS ou macOS, transmise par Chrome). Certaines voix de Google fonctionnent en ligne ; le texte est alors envoyé à Google, comme pour toute autre application qui utilise cette voix. Vous choisissez vous-même la voix dans la barre."
+        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (par exemple une voix de Windows, ChromeOS ou macOS, transmise par Chrome). Certaines voix fonctionnent en ligne, comme une partie des voix de Google. L'extension ne les utilise que si vous l'activez vous-même dans les paramètres ; le texte est alors envoyé au fournisseur de cette voix. Par défaut, le texte reste sur votre appareil. Vous choisissez vous-même la voix dans la barre."
       ],
       [
         "PDF :",
@@ -78,7 +78,7 @@
     "punten": [
       [
         "Reading aloud:",
-        "the text you have read aloud goes to the voice of your own device (for example a Windows, ChromeOS or macOS voice, passed on by Chrome). Some Google voices work online; the text then goes to Google, as with any other application that uses that voice. You choose the voice yourself in the toolbar."
+        "the text you have read aloud goes to the voice of your own device (for example a Windows, ChromeOS or macOS voice, passed on by Chrome). Some voices work online, such as some of Google's voices. The extension only uses them if you turn this on yourself in the settings; the text then goes to the provider of that voice. By default, the text stays on your device. You choose the voice yourself in the toolbar."
       ],
       [
         "PDFs:",
@@ -112,7 +112,7 @@
     "punten": [
       [
         "Vorlesen:",
-        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (zum Beispiel eine Stimme von Windows, ChromeOS oder macOS, die Chrome weitergibt). Einige Stimmen von Google arbeiten online; dann geht der Text an Google, wie bei jeder anderen Anwendung, die diese Stimme nutzt. Sie wählen die Stimme selbst in der Leiste."
+        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (zum Beispiel eine Stimme von Windows, ChromeOS oder macOS, die Chrome weitergibt). Einige Stimmen arbeiten online, etwa ein Teil der Stimmen von Google. Die Erweiterung nutzt sie nur, wenn Sie das selbst in den Einstellungen einschalten; dann geht der Text an den Anbieter dieser Stimme. Standardmäßig bleibt der Text auf Ihrem Gerät. Sie wählen die Stimme selbst in der Leiste."
       ],
       [
         "PDFs:",
@@ -146,7 +146,7 @@
     "punten": [
       [
         "Lectura en voz alta:",
-        "el texto que hace leer va a la voz de su propio dispositivo (por ejemplo una voz de Windows, ChromeOS o macOS, que Chrome transmite). Algunas voces de Google funcionan en línea; en ese caso el texto va a Google, como con cualquier otra aplicación que use esa voz. Usted elige la voz en la barra."
+        "el texto que hace leer va a la voz de su propio dispositivo (por ejemplo una voz de Windows, ChromeOS o macOS, que Chrome transmite). Algunas voces funcionan en línea, como parte de las voces de Google. La extensión solo las usa si usted lo activa en la configuración; en ese caso el texto va al proveedor de esa voz. Por defecto, el texto se queda en su dispositivo. Usted elige la voz en la barra."
       ],
       [
         "PDF:",
