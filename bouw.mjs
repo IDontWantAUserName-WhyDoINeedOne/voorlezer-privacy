@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 // Openbaar contactadres (een alias, zonder persoonlijke gegevens).
-const CONTACT = "VUL-HIER-HET-CONTACTADRES-IN";
+const CONTACT = "admin@willeware.com";
 
 const TEKST = JSON.parse(readFileSync(new URL("./tekst.json", import.meta.url), "utf8"));
 const TALEN = ["nl", "fr", "en", "de", "es"];
