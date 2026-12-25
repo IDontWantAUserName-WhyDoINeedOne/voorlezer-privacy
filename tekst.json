@@ -5,7 +5,7 @@
     "h1": "Privacy bij Voorlezer voor pdf en tekst",
     "intro": "Voorlezer voor pdf en tekst is een extensie voor Google Chrome die tekst, pdf's en afbeeldingen voorleest. Hier lees je wat de extensie met je gegevens doet.",
     "verzamelt": "Wat de extensie verzamelt",
-    "niets": "Niets. De extensie verzamelt geen persoonsgegevens, houdt niet bij welke websites je bezoekt en stuurt niets naar de maker of naar iemand anders. Er is geen account, geen reclame en geen analyse van gebruik.",
+    "niets": "Niets. De extensie verzamelt geen persoonsgegevens, houdt niet bij welke websites je bezoekt en stuurt niets naar de maker. Enkel als je zelf online stemmen aanzet, gaat de tekst die je laat voorlezen naar de aanbieder van die stem. Er is geen account, geen reclame en geen analyse van gebruik.",
     "toestel": "Wat er op je toestel gebeurt",
     "punten": [
       [
@@ -26,7 +26,7 @@
       ]
     ],
     "toegang": "Toegang tot websites",
-    "toegangTekst": "De extensie vraagt enkel toegang tot een website als je die zelf toevoegt in de instellingen, of als je op een pagina op het icoon klikt, rechtsklikt of een sneltoets gebruikt. Dan leest ze de tekst van die pagina, om ze voor te lezen. Die tekst wordt nergens opgeslagen of verstuurd.",
+    "toegangTekst": "De extensie vraagt enkel toegang tot een website als je die zelf toevoegt in de instellingen, of als je op een pagina op het icoon klikt, rechtsklikt of een sneltoets gebruikt. Dan leest ze de tekst van die pagina, om ze voor te lezen. Die tekst wordt niet opgeslagen, en enkel verstuurd als je zelf een online stem gebruikt.",
     "beheerd": "Beheerde toestellen",
     "beheerdTekst": "Op een toestel van een organisatie kan de beheerder de instellingen vastleggen via de Google Admin-console. De extensie stuurt ook dan niets naar de beheerder of naar de maker.",
     "contact": "Contact",
@@ -39,7 +39,7 @@
     "h1": "Confidentialité de Lecteur PDF et texte",
     "intro": "Lecteur PDF et texte est une extension pour Google Chrome qui lit à voix haute du texte, des PDF et des images. Cette page explique ce que l'extension fait de vos données.",
     "verzamelt": "Ce que l'extension collecte",
-    "niets": "Rien. L'extension ne collecte aucune donnée personnelle, ne garde pas de trace des sites web que vous visitez et n'envoie rien à son créateur ni à personne d'autre. Il n'y a pas de compte, pas de publicité et pas d'analyse d'utilisation.",
+    "niets": "Rien. L'extension ne collecte aucune donnée personnelle, ne garde pas de trace des sites web que vous visitez et n'envoie rien à son créateur. Seulement si vous activez vous-même les voix en ligne, le texte que vous faites lire est envoyé au fournisseur de cette voix. Il n'y a pas de compte, pas de publicité et pas d'analyse d'utilisation.",
     "toestel": "Ce qui se passe sur votre appareil",
     "punten": [
       [
@@ -60,7 +60,7 @@
       ]
     ],
     "toegang": "Accès aux sites web",
-    "toegangTekst": "L'extension ne demande l'accès à un site web que si vous l'ajoutez vous-même dans les paramètres, ou si, sur une page, vous cliquez sur l'icône, faites un clic droit ou utilisez un raccourci clavier. Elle lit alors le texte de cette page pour le lire à voix haute. Ce texte n'est enregistré ni envoyé nulle part.",
+    "toegangTekst": "L'extension ne demande l'accès à un site web que si vous l'ajoutez vous-même dans les paramètres, ou si, sur une page, vous cliquez sur l'icône, faites un clic droit ou utilisez un raccourci clavier. Elle lit alors le texte de cette page pour le lire à voix haute. Ce texte n'est pas enregistré, et n'est envoyé que si vous utilisez vous-même une voix en ligne.",
     "beheerd": "Appareils gérés",
     "beheerdTekst": "Sur un appareil d'une organisation, l'administrateur peut fixer les paramètres via la console d'administration Google. Même dans ce cas, l'extension n'envoie rien à l'administrateur ni à son créateur.",
     "contact": "Contact",
@@ -73,7 +73,7 @@
     "h1": "PDF and Text Reader privacy policy",
     "intro": "PDF and Text Reader is a Google Chrome extension that reads text, PDFs and images aloud. This page explains what the extension does with your data.",
     "verzamelt": "What the extension collects",
-    "niets": "Nothing. The extension does not collect any personal data, does not keep track of the websites you visit and does not send anything to the developer or to anyone else. There is no account, no advertising and no usage analytics.",
+    "niets": "Nothing. The extension does not collect any personal data, does not keep track of the websites you visit and does not send anything to the developer. Only if you turn on online voices yourself, the text you have read aloud goes to the provider of that voice. There is no account, no advertising and no usage analytics.",
     "toestel": "What happens on your device",
     "punten": [
       [
@@ -94,7 +94,7 @@
       ]
     ],
     "toegang": "Access to websites",
-    "toegangTekst": "The extension only asks for access to a website if you add it yourself in the settings, or if you click the icon on a page, right-click or use a keyboard shortcut. It then reads the text of that page in order to read it aloud. That text is not saved or sent anywhere.",
+    "toegangTekst": "The extension only asks for access to a website if you add it yourself in the settings, or if you click the icon on a page, right-click or use a keyboard shortcut. It then reads the text of that page in order to read it aloud. That text is not saved, and is only sent if you use an online voice yourself.",
     "beheerd": "Managed devices",
     "beheerdTekst": "On a device of an organisation, the administrator can set the settings through the Google Admin console. Even then, the extension sends nothing to the administrator or to the developer.",
     "contact": "Contact",
@@ -107,7 +107,7 @@
     "h1": "Datenschutz bei Vorleser für PDF und Text",
     "intro": "Vorleser für PDF und Text ist eine Erweiterung für Google Chrome, die Texte, PDFs und Bilder vorliest. Hier erfahren Sie, was die Erweiterung mit Ihren Daten macht.",
     "verzamelt": "Was die Erweiterung erfasst",
-    "niets": "Nichts. Die Erweiterung erfasst keine personenbezogenen Daten, verfolgt nicht, welche Websites Sie besuchen, und sendet nichts an den Entwickler oder an andere. Es gibt kein Konto, keine Werbung und keine Nutzungsanalyse.",
+    "niets": "Nichts. Die Erweiterung erfasst keine personenbezogenen Daten, verfolgt nicht, welche Websites Sie besuchen, und sendet nichts an den Entwickler. Nur wenn Sie Online-Stimmen selbst einschalten, geht der Text, den Sie vorlesen lassen, an den Anbieter dieser Stimme. Es gibt kein Konto, keine Werbung und keine Nutzungsanalyse.",
     "toestel": "Was auf Ihrem Gerät geschieht",
     "punten": [
       [
@@ -128,7 +128,7 @@
       ]
     ],
     "toegang": "Zugriff auf Websites",
-    "toegangTekst": "Die Erweiterung fragt nur dann nach Zugriff auf eine Website, wenn Sie diese selbst in den Einstellungen hinzufügen oder auf einer Seite auf das Symbol klicken, mit der rechten Maustaste klicken oder ein Tastenkürzel verwenden. Dann liest sie den Text dieser Seite, um ihn vorzulesen. Dieser Text wird nirgends gespeichert oder gesendet.",
+    "toegangTekst": "Die Erweiterung fragt nur dann nach Zugriff auf eine Website, wenn Sie diese selbst in den Einstellungen hinzufügen oder auf einer Seite auf das Symbol klicken, mit der rechten Maustaste klicken oder ein Tastenkürzel verwenden. Dann liest sie den Text dieser Seite, um ihn vorzulesen. Dieser Text wird nicht gespeichert und nur gesendet, wenn Sie selbst eine Online-Stimme verwenden.",
     "beheerd": "Verwaltete Geräte",
     "beheerdTekst": "Auf einem Gerät einer Organisation kann der Administrator die Einstellungen über die Google Admin-Konsole festlegen. Auch dann sendet die Erweiterung nichts an den Administrator oder an den Entwickler.",
     "contact": "Kontakt",
@@ -141,7 +141,7 @@
     "h1": "Privacidad de Lector de PDF y texto",
     "intro": "Lector de PDF y texto es una extensión para Google Chrome que lee en voz alta textos, PDF e imágenes. Aquí puede leer qué hace la extensión con sus datos.",
     "verzamelt": "Qué recopila la extensión",
-    "niets": "Nada. La extensión no recopila datos personales, no registra qué sitios web visita y no envía nada al desarrollador ni a nadie más. No hay cuenta, ni publicidad, ni análisis de uso.",
+    "niets": "Nada. La extensión no recopila datos personales, no registra qué sitios web visita y no envía nada al desarrollador. Solo si usted activa las voces en línea, el texto que escucha se envía al proveedor de esa voz. No hay cuenta, ni publicidad, ni análisis de uso.",
     "toestel": "Qué ocurre en su dispositivo",
     "punten": [
       [
@@ -162,7 +162,7 @@
       ]
     ],
     "toegang": "Acceso a sitios web",
-    "toegangTekst": "La extensión solo pide acceso a un sitio web si usted lo añade en la configuración, o si en una página hace clic en el icono, hace clic con el botón derecho o usa un atajo de teclado. Entonces lee el texto de esa página para leerlo en voz alta. Ese texto no se guarda ni se envía a ningún sitio.",
+    "toegangTekst": "La extensión solo pide acceso a un sitio web si usted lo añade en la configuración, o si en una página hace clic en el icono, hace clic con el botón derecho o usa un atajo de teclado. Entonces lee el texto de esa página para leerlo en voz alta. Ese texto no se guarda, y solo se envía si usted usa una voz en línea.",
     "beheerd": "Dispositivos gestionados",
     "beheerdTekst": "En un dispositivo de una organización, el administrador puede fijar la configuración mediante la Consola de administración de Google. Incluso entonces, la extensión no envía nada al administrador ni al desarrollador.",
     "contact": "Contacto",
