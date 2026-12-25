@@ -10,7 +10,7 @@
     "punten": [
       [
         "Voorlezen:",
-        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (bijvoorbeeld een stem van Windows, ChromeOS of macOS, die Chrome doorgeeft). Sommige stemmen werken online, zoals een deel van de stemmen van Google. De extensie gebruikt die enkel als je dat zelf aanzet in de instellingen; dan gaat de tekst naar de aanbieder van die stem. Standaard blijft de tekst op je toestel. Je kiest de stem zelf in de balk."
+        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (bijvoorbeeld een stem van Windows, ChromeOS of macOS, die Chrome doorgeeft). Sommige stemmen werken online, zoals een deel van de stemmen van Google. De extensie gebruikt die enkel als je dat zelf aanzet in de instellingen; dan gaat de tekst naar de aanbieder van die stem. Standaard blijft de tekst op je toestel. Of een stem online werkt, geeft de stem zelf door aan Chrome. Je kiest de stem zelf in de balk."
       ],
       [
         "Pdf's:",
@@ -22,7 +22,7 @@
       ],
       [
         "Instellingen:",
-        "de websites die je toestond, je uitspraaklijst, de gekozen stem en de plaats van de balk worden op je toestel opgeslagen (in de opslag van Chrome en van de website). Ze verlaten je toestel niet. Verwijder je de extensie, dan verdwijnen ze."
+        "de websites die je toestond, je uitspraaklijst, de gekozen stem en snelheid en de plaats van de balk worden op je toestel opgeslagen, in de opslag van de extensie. Een website kan ze niet lezen. Ze verlaten je toestel niet. Verwijder je de extensie, dan verdwijnen ze."
       ]
     ],
     "toegang": "Toegang tot websites",
@@ -31,7 +31,7 @@
     "beheerdTekst": "Op een toestel van een organisatie kan de beheerder de instellingen vastleggen via de Google Admin-console. De extensie stuurt ook dan niets naar de beheerder of naar de maker.",
     "contact": "Contact",
     "contactTekst": "Vragen over deze verklaring: mail naar",
-    "datum": "Laatst bijgewerkt op 24 december 2026."
+    "datum": "Laatst bijgewerkt op 25 december 2026."
   },
   "fr": {
     "titel": "Confidentialité · Lecteur PDF et texte",
@@ -44,7 +44,7 @@
     "punten": [
       [
         "Lecture :",
-        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (par exemple une voix de Windows, ChromeOS ou macOS, transmise par Chrome). Certaines voix fonctionnent en ligne, comme une partie des voix de Google. L'extension ne les utilise que si vous l'activez vous-même dans les paramètres ; le texte est alors envoyé au fournisseur de cette voix. Par défaut, le texte reste sur votre appareil. Vous choisissez vous-même la voix dans la barre."
+        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (par exemple une voix de Windows, ChromeOS ou macOS, transmise par Chrome). Certaines voix fonctionnent en ligne, comme une partie des voix de Google. L'extension ne les utilise que si vous l'activez vous-même dans les paramètres ; le texte est alors envoyé au fournisseur de cette voix. Par défaut, le texte reste sur votre appareil. C'est la voix elle-même qui indique à Chrome si elle fonctionne en ligne. Vous choisissez vous-même la voix dans la barre."
       ],
       [
         "PDF :",
@@ -56,7 +56,7 @@
       ],
       [
         "Paramètres :",
-        "les sites web que vous avez autorisés, votre liste de prononciation, la voix choisie et la position de la barre sont enregistrés sur votre appareil (dans le stockage de Chrome et du site web). Ils ne quittent pas votre appareil. Si vous supprimez l'extension, ils disparaissent."
+        "les sites web que vous avez autorisés, votre liste de prononciation, la voix et la vitesse choisies et la position de la barre sont enregistrés sur votre appareil, dans le stockage de l'extension. Un site web ne peut pas les lire. Ils ne quittent pas votre appareil. Si vous supprimez l'extension, ils disparaissent."
       ]
     ],
     "toegang": "Accès aux sites web",
@@ -65,7 +65,7 @@
     "beheerdTekst": "Sur un appareil d'une organisation, l'administrateur peut fixer les paramètres via la console d'administration Google. Même dans ce cas, l'extension n'envoie rien à l'administrateur ni à son créateur.",
     "contact": "Contact",
     "contactTekst": "Des questions sur cette déclaration ? Écrivez à",
-    "datum": "Dernière mise à jour : 24 décembre 2026."
+    "datum": "Dernière mise à jour : 25 décembre 2026."
   },
   "en": {
     "titel": "Privacy · PDF and Text Reader",
@@ -78,7 +78,7 @@
     "punten": [
       [
         "Reading aloud:",
-        "the text you have read aloud goes to the voice of your own device (for example a Windows, ChromeOS or macOS voice, passed on by Chrome). Some voices work online, such as some of Google's voices. The extension only uses them if you turn this on yourself in the settings; the text then goes to the provider of that voice. By default, the text stays on your device. You choose the voice yourself in the toolbar."
+        "the text you have read aloud goes to the voice of your own device (for example a Windows, ChromeOS or macOS voice, passed on by Chrome). Some voices work online, such as some of Google's voices. The extension only uses them if you turn this on yourself in the settings; the text then goes to the provider of that voice. By default, the text stays on your device. Whether a voice works online is what the voice itself reports to Chrome. You choose the voice yourself in the toolbar."
       ],
       [
         "PDFs:",
@@ -90,7 +90,7 @@
       ],
       [
         "Settings:",
-        "the websites you allowed, your pronunciation list, the chosen voice and the position of the toolbar are saved on your device (in the storage of Chrome and of the website). They do not leave your device. If you remove the extension, they are deleted."
+        "the websites you allowed, your pronunciation list, the chosen voice and speed and the position of the toolbar are saved on your device, in the extension's own storage. A website cannot read them. They do not leave your device. If you remove the extension, they are deleted."
       ]
     ],
     "toegang": "Access to websites",
@@ -99,7 +99,7 @@
     "beheerdTekst": "On a device of an organisation, the administrator can set the settings through the Google Admin console. Even then, the extension sends nothing to the administrator or to the developer.",
     "contact": "Contact",
     "contactTekst": "Questions about this policy: email",
-    "datum": "Last updated on 24 December 2026."
+    "datum": "Last updated on 25 December 2026."
   },
   "de": {
     "titel": "Datenschutz · Vorleser für PDF und Text",
@@ -112,7 +112,7 @@
     "punten": [
       [
         "Vorlesen:",
-        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (zum Beispiel eine Stimme von Windows, ChromeOS oder macOS, die Chrome weitergibt). Einige Stimmen arbeiten online, etwa ein Teil der Stimmen von Google. Die Erweiterung nutzt sie nur, wenn Sie das selbst in den Einstellungen einschalten; dann geht der Text an den Anbieter dieser Stimme. Standardmäßig bleibt der Text auf Ihrem Gerät. Sie wählen die Stimme selbst in der Leiste."
+        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (zum Beispiel eine Stimme von Windows, ChromeOS oder macOS, die Chrome weitergibt). Einige Stimmen arbeiten online, etwa ein Teil der Stimmen von Google. Die Erweiterung nutzt sie nur, wenn Sie das selbst in den Einstellungen einschalten; dann geht der Text an den Anbieter dieser Stimme. Standardmäßig bleibt der Text auf Ihrem Gerät. Ob eine Stimme online arbeitet, meldet die Stimme selbst an Chrome. Sie wählen die Stimme selbst in der Leiste."
       ],
       [
         "PDFs:",
@@ -124,7 +124,7 @@
       ],
       [
         "Einstellungen:",
-        "die Websites, die Sie erlaubt haben, Ihre Aussprachliste, die gewählte Stimme und die Position der Leiste werden auf Ihrem Gerät gespeichert (im Speicher von Chrome und der Website). Sie verlassen Ihr Gerät nicht. Wenn Sie die Erweiterung entfernen, werden sie gelöscht."
+        "die Websites, die Sie erlaubt haben, Ihre Aussprachliste, die gewählte Stimme und Geschwindigkeit und die Position der Leiste werden auf Ihrem Gerät gespeichert, im Speicher der Erweiterung. Eine Website kann sie nicht lesen. Sie verlassen Ihr Gerät nicht. Wenn Sie die Erweiterung entfernen, werden sie gelöscht."
       ]
     ],
     "toegang": "Zugriff auf Websites",
@@ -133,7 +133,7 @@
     "beheerdTekst": "Auf einem Gerät einer Organisation kann der Administrator die Einstellungen über die Google Admin-Konsole festlegen. Auch dann sendet die Erweiterung nichts an den Administrator oder an den Entwickler.",
     "contact": "Kontakt",
     "contactTekst": "Fragen zu dieser Erklärung: schreiben Sie an",
-    "datum": "Zuletzt aktualisiert am 24. Dezember 2026."
+    "datum": "Zuletzt aktualisiert am 25. Dezember 2026."
   },
   "es": {
     "titel": "Privacidad · Lector de PDF y texto",
@@ -146,7 +146,7 @@
     "punten": [
       [
         "Lectura en voz alta:",
-        "el texto que hace leer va a la voz de su propio dispositivo (por ejemplo una voz de Windows, ChromeOS o macOS, que Chrome transmite). Algunas voces funcionan en línea, como parte de las voces de Google. La extensión solo las usa si usted lo activa en la configuración; en ese caso el texto va al proveedor de esa voz. Por defecto, el texto se queda en su dispositivo. Usted elige la voz en la barra."
+        "el texto que hace leer va a la voz de su propio dispositivo (por ejemplo una voz de Windows, ChromeOS o macOS, que Chrome transmite). Algunas voces funcionan en línea, como parte de las voces de Google. La extensión solo las usa si usted lo activa en la configuración; en ese caso el texto va al proveedor de esa voz. Por defecto, el texto se queda en su dispositivo. Es la propia voz la que indica a Chrome si funciona en línea. Usted elige la voz en la barra."
       ],
       [
         "PDF:",
@@ -158,7 +158,7 @@
       ],
       [
         "Configuración:",
-        "los sitios web que permitió, su lista de pronunciación, la voz elegida y la posición de la barra se guardan en su dispositivo (en el almacenamiento de Chrome y del sitio web). No salen de su dispositivo. Si elimina la extensión, desaparecen."
+        "los sitios web que permitió, su lista de pronunciación, la voz y la velocidad elegidas y la posición de la barra se guardan en su dispositivo, en el almacenamiento de la extensión. Un sitio web no puede leerlos. No salen de su dispositivo. Si elimina la extensión, desaparecen."
       ]
     ],
     "toegang": "Acceso a sitios web",
@@ -167,6 +167,6 @@
     "beheerdTekst": "En un dispositivo de una organización, el administrador puede fijar la configuración mediante la Consola de administración de Google. Incluso entonces, la extensión no envía nada al administrador ni al desarrollador.",
     "contact": "Contacto",
     "contactTekst": "Preguntas sobre esta declaración: escriba a",
-    "datum": "Última actualización: 24 de diciembre de 2026."
+    "datum": "Última actualización: 25 de diciembre de 2026."
   }
 }
