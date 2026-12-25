@@ -43,6 +43,8 @@ ${t.punten.map(([kop, tekst]) => `      <li><b>${esc(kop)}</b> ${esc(tekst)}</li
     <p>${esc(t.toegangTekst)}</p>
     <h2>${esc(t.beheerd)}</h2>
     <p>${esc(t.beheerdTekst)}</p>
+    <h2>${esc(t.wijziging)}</h2>
+    <p>${esc(t.wijzigingTekst)}</p>
     <h2>${esc(t.contact)}</h2>
     <p>${esc(t.contactTekst)} <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
     <p class="klein">${esc(t.datum)}</p>
