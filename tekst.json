@@ -18,7 +18,7 @@
       ],
       [
         "Tekst in afbeeldingen:",
-        "wordt op je toestel herkend. De herkenning zit in de extensie zelf. Moet de afbeelding daarvoor opnieuw opgehaald worden, dan enkel bij de website zelf, en enkel op een website die je toestond."
+        "wordt op je toestel herkend. De herkenning zit in de extensie zelf. Moet de afbeelding daarvoor opnieuw opgehaald worden, dan enkel van een website die je toestond."
       ],
       [
         "Instellingen:",
@@ -54,7 +54,7 @@
       ],
       [
         "Texte dans les images :",
-        "il est reconnu sur votre appareil. La reconnaissance fait partie de l'extension elle-même. Si l'image doit être récupérée une nouvelle fois pour cela, c'est uniquement auprès du site lui-même, et uniquement sur un site que vous avez autorisé."
+        "il est reconnu sur votre appareil. La reconnaissance fait partie de l'extension elle-même. Si l'image doit être récupérée une nouvelle fois pour cela, c'est uniquement auprès d'un site que vous avez autorisé."
       ],
       [
         "Paramètres :",
@@ -90,7 +90,7 @@
       ],
       [
         "Text in images:",
-        "is recognised on your device. The recognition is built into the extension itself. If the image has to be fetched again for this, it is only fetched from the website itself, and only on a website you allowed."
+        "is recognised on your device. The recognition is built into the extension itself. If the image has to be fetched again for this, it is only fetched from a website you allowed."
       ],
       [
         "Settings:",
@@ -126,7 +126,7 @@
       ],
       [
         "Text in Bildern:",
-        "wird auf Ihrem Gerät erkannt. Die Erkennung ist Teil der Erweiterung selbst. Muss das Bild dafür erneut abgerufen werden, dann nur bei der Website selbst und nur auf einer Website, die Sie erlaubt haben."
+        "wird auf Ihrem Gerät erkannt. Die Erkennung ist Teil der Erweiterung selbst. Muss das Bild dafür erneut abgerufen werden, dann nur von einer Website, die Sie erlaubt haben."
       ],
       [
         "Einstellungen:",
@@ -162,7 +162,7 @@
       ],
       [
         "Texto en imágenes:",
-        "se reconoce en su dispositivo. El reconocimiento está incluido en la propia extensión. Si para ello hay que descargar la imagen de nuevo, solo se hace desde el propio sitio web, y solo en un sitio que usted permitió."
+        "se reconoce en su dispositivo. El reconocimiento está incluido en la propia extensión. Si para ello hay que descargar la imagen de nuevo, solo se hace desde un sitio web que usted permitió."
       ],
       [
         "Configuración:",
