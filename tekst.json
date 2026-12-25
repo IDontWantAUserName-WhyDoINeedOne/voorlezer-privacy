@@ -5,16 +5,16 @@
     "h1": "Privacy bij Voorlezer voor pdf en tekst",
     "intro": "Voorlezer voor pdf en tekst is een extensie voor Google Chrome die tekst, pdf's en afbeeldingen voorleest. Hier lees je wat de extensie met je gegevens doet.",
     "verzamelt": "Wat de extensie verzamelt",
-    "niets": "Niets. De extensie verzamelt geen persoonsgegevens, houdt niet bij welke websites je bezoekt en stuurt niets naar de maker. Enkel als je zelf online stemmen aanzet, gaat de tekst die je laat voorlezen naar de aanbieder van die stem. Er is geen account, geen reclame en geen analyse van gebruik.",
+    "niets": "Niets. De extensie verzamelt geen persoonsgegevens, houdt niet bij welke websites je bezoekt en stuurt niets naar de maker. Enkel als jij of de beheerder van je toestel online stemmen aanzet, gaat de tekst die je laat voorlezen naar de aanbieder van die stem. Er is geen account, geen reclame en geen analyse van gebruik.",
     "toestel": "Wat er op je toestel gebeurt",
     "punten": [
       [
         "Voorlezen:",
-        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (bijvoorbeeld een stem van Windows, ChromeOS of macOS, die Chrome doorgeeft). Sommige stemmen werken online, zoals een deel van de stemmen van Google. De extensie gebruikt die enkel als je dat zelf aanzet in de instellingen; dan gaat de tekst naar de aanbieder van die stem. Standaard blijft de tekst op je toestel. Of een stem online werkt, geeft de stem zelf door aan Chrome. Je kiest de stem zelf in de balk."
+        "de tekst die je laat voorlezen, gaat naar de stem van je eigen toestel (bijvoorbeeld een stem van Windows, ChromeOS of macOS, die Chrome doorgeeft). Sommige stemmen werken online, zoals een deel van de stemmen van Google. De extensie gebruikt die enkel als je dat zelf aanzet in de instellingen, of als de beheerder van je toestel dat doet; dan gaat de tekst naar de aanbieder van die stem. Standaard blijft de tekst op je toestel. Of een stem online werkt, geeft de stem zelf door aan Chrome. Je kiest de stem zelf in de balk."
       ],
       [
         "Pdf's:",
-        "een pdf op een website die je in de instellingen toestond, haalt de extensie op bij die website zelf, met je bestaande sessie, om hem in de eigen viewer te tonen. Een pdf die je zelf opent, blijft op je toestel."
+        "een pdf op een website die je in de instellingen toestond, haalt de extensie op bij die website zelf, met je bestaande sessie, om hem in de eigen viewer te tonen. Een pdf die je zelf opent, blijft op je toestel. Zijn naam staat als titel in het tabblad, en Chrome onthoudt die titel in je geschiedenis, zoals bij elke pagina."
       ],
       [
         "Tekst in afbeeldingen:",
@@ -22,11 +22,11 @@
       ],
       [
         "Instellingen:",
-        "de websites die je toestond, je uitspraaklijst, de gekozen stem en snelheid en de plaats van de balk worden op je toestel opgeslagen, in de opslag van de extensie. Een website kan ze niet lezen. Ze verlaten je toestel niet. Verwijder je de extensie, dan verdwijnen ze."
+        "de websites die je toestond, je uitspraaklijst, de taal op het scherm, de gekozen stem per taal, je keuze voor online stemmen, de snelheid en de plaats van de balk worden op je toestel opgeslagen, in de opslag van de extensie. Een website kan ze niet lezen. Ze verlaten je toestel niet. Verwijder je de extensie, dan verdwijnen ze."
       ]
     ],
     "toegang": "Toegang tot websites",
-    "toegangTekst": "De extensie vraagt enkel toegang tot een website als je die zelf toevoegt in de instellingen, of als je op een pagina op het icoon klikt, rechtsklikt of een sneltoets gebruikt. Zet je zelf aan dat de balk op elke website open blijft, dan vraagt de extensie toegang tot alle websites. Ze komt ook dan enkel in een tabblad waar jij de balk opende. Dan leest ze de tekst van die pagina, om ze voor te lezen. Die tekst wordt niet opgeslagen, en enkel verstuurd als je zelf een online stem gebruikt.",
+    "toegangTekst": "De extensie vraagt enkel toegang tot een website als je die zelf toevoegt in de instellingen, of als je op een pagina op het icoon klikt, rechtsklikt of een sneltoets gebruikt. Zet je zelf aan dat de balk op elke website open blijft, dan vraagt de extensie toegang tot alle websites. Ze komt ook dan enkel in een tabblad waar jij de balk opende, en in nieuwe tabbladen die je van daaruit opent. Dan leest ze de tekst van die pagina, om ze voor te lezen. Die tekst wordt niet opgeslagen, en enkel verstuurd als je een online stem gebruikt.",
     "beheerd": "Beheerde toestellen",
     "beheerdTekst": "Op een toestel van een organisatie kan de beheerder de instellingen vastleggen via de Google Admin-console. De extensie stuurt ook dan niets naar de beheerder of naar de maker.",
     "wijziging": "Wijzigingen",
@@ -41,16 +41,16 @@
     "h1": "Confidentialité de Lecteur PDF et texte",
     "intro": "Lecteur PDF et texte est une extension pour Google Chrome qui lit à voix haute du texte, des PDF et des images. Cette page explique ce que l'extension fait de vos données.",
     "verzamelt": "Ce que l'extension collecte",
-    "niets": "Rien. L'extension ne collecte aucune donnée personnelle, ne garde pas de trace des sites web que vous visitez et n'envoie rien à son créateur. Seulement si vous activez vous-même les voix en ligne, le texte que vous faites lire est envoyé au fournisseur de cette voix. Il n'y a pas de compte, pas de publicité et pas d'analyse d'utilisation.",
+    "niets": "Rien. L'extension ne collecte aucune donnée personnelle, ne garde pas de trace des sites web que vous visitez et n'envoie rien à son créateur. Seulement si vous, ou l'administrateur de votre appareil, activez les voix en ligne, le texte que vous faites lire est envoyé au fournisseur de cette voix. Il n'y a pas de compte, pas de publicité et pas d'analyse d'utilisation.",
     "toestel": "Ce qui se passe sur votre appareil",
     "punten": [
       [
         "Lecture :",
-        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (par exemple une voix de Windows, ChromeOS ou macOS, transmise par Chrome). Certaines voix fonctionnent en ligne, comme une partie des voix de Google. L'extension ne les utilise que si vous l'activez vous-même dans les paramètres ; le texte est alors envoyé au fournisseur de cette voix. Par défaut, le texte reste sur votre appareil. C'est la voix elle-même qui indique à Chrome si elle fonctionne en ligne. Vous choisissez vous-même la voix dans la barre."
+        "le texte que vous faites lire est envoyé à la voix de votre propre appareil (par exemple une voix de Windows, ChromeOS ou macOS, transmise par Chrome). Certaines voix fonctionnent en ligne, comme une partie des voix de Google. L'extension ne les utilise que si vous l'activez vous-même dans les paramètres, ou si l'administrateur de votre appareil le fait ; le texte est alors envoyé au fournisseur de cette voix. Par défaut, le texte reste sur votre appareil. C'est la voix elle-même qui indique à Chrome si elle fonctionne en ligne. Vous choisissez vous-même la voix dans la barre."
       ],
       [
         "PDF :",
-        "un PDF sur un site web que vous avez autorisé dans les paramètres est récupéré par l'extension auprès de ce site lui-même, avec votre session existante, pour l'afficher dans sa propre visionneuse. Un PDF que vous ouvrez vous-même reste sur votre appareil."
+        "un PDF sur un site web que vous avez autorisé dans les paramètres est récupéré par l'extension auprès de ce site lui-même, avec votre session existante, pour l'afficher dans sa propre visionneuse. Un PDF que vous ouvrez vous-même reste sur votre appareil. Son nom apparaît comme titre de l'onglet, et Chrome garde ce titre dans votre historique, comme pour toute page."
       ],
       [
         "Texte dans les images :",
@@ -58,11 +58,11 @@
       ],
       [
         "Paramètres :",
-        "les sites web que vous avez autorisés, votre liste de prononciation, la voix et la vitesse choisies et la position de la barre sont enregistrés sur votre appareil, dans le stockage de l'extension. Un site web ne peut pas les lire. Ils ne quittent pas votre appareil. Si vous supprimez l'extension, ils disparaissent."
+        "les sites web que vous avez autorisés, votre liste de prononciation, la langue d'affichage, la voix choisie pour chaque langue, votre choix pour les voix en ligne, la vitesse et la position de la barre sont enregistrés sur votre appareil, dans le stockage de l'extension. Un site web ne peut pas les lire. Ils ne quittent pas votre appareil. Si vous supprimez l'extension, ils disparaissent."
       ]
     ],
     "toegang": "Accès aux sites web",
-    "toegangTekst": "L'extension ne demande l'accès à un site web que si vous l'ajoutez vous-même dans les paramètres, ou si, sur une page, vous cliquez sur l'icône, faites un clic droit ou utilisez un raccourci clavier. Si vous activez vous-même l'option qui garde la barre ouverte sur chaque site web, l'extension demande l'accès à tous les sites web. Même dans ce cas, elle ne vient que dans un onglet où vous avez ouvert la barre. Elle lit alors le texte de cette page pour le lire à voix haute. Ce texte n'est pas enregistré, et n'est envoyé que si vous utilisez vous-même une voix en ligne.",
+    "toegangTekst": "L'extension ne demande l'accès à un site web que si vous l'ajoutez vous-même dans les paramètres, ou si, sur une page, vous cliquez sur l'icône, faites un clic droit ou utilisez un raccourci clavier. Si vous activez vous-même l'option qui garde la barre ouverte sur chaque site web, l'extension demande l'accès à tous les sites web. Même dans ce cas, elle ne vient que dans un onglet où vous avez ouvert la barre, et dans les nouveaux onglets que vous ouvrez à partir de celui-ci. Elle lit alors le texte de cette page pour le lire à voix haute. Ce texte n'est pas enregistré, et n'est envoyé que si vous utilisez une voix en ligne.",
     "beheerd": "Appareils gérés",
     "beheerdTekst": "Sur un appareil d'une organisation, l'administrateur peut fixer les paramètres via la console d'administration Google. Même dans ce cas, l'extension n'envoie rien à l'administrateur ni à son créateur.",
     "wijziging": "Modifications",
@@ -77,16 +77,16 @@
     "h1": "PDF and Text Reader privacy policy",
     "intro": "PDF and Text Reader is a Google Chrome extension that reads text, PDFs and images aloud. This page explains what the extension does with your data.",
     "verzamelt": "What the extension collects",
-    "niets": "Nothing. The extension does not collect any personal data, does not keep track of the websites you visit and does not send anything to the developer. Only if you turn on online voices yourself, the text you have read aloud goes to the provider of that voice. There is no account, no advertising and no usage analytics.",
+    "niets": "Nothing. The extension does not collect any personal data, does not keep track of the websites you visit and does not send anything to the developer. Only if you, or the administrator of your device, turn on online voices, the text you have read aloud goes to the provider of that voice. There is no account, no advertising and no usage analytics.",
     "toestel": "What happens on your device",
     "punten": [
       [
         "Reading aloud:",
-        "the text you have read aloud goes to the voice of your own device (for example a Windows, ChromeOS or macOS voice, passed on by Chrome). Some voices work online, such as some of Google's voices. The extension only uses them if you turn this on yourself in the settings; the text then goes to the provider of that voice. By default, the text stays on your device. Whether a voice works online is what the voice itself reports to Chrome. You choose the voice yourself in the toolbar."
+        "the text you have read aloud goes to the voice of your own device (for example a Windows, ChromeOS or macOS voice, passed on by Chrome). Some voices work online, such as some of Google's voices. The extension only uses them if you turn this on yourself in the settings, or if the administrator of your device does; the text then goes to the provider of that voice. By default, the text stays on your device. Whether a voice works online is what the voice itself reports to Chrome. You choose the voice yourself in the toolbar."
       ],
       [
         "PDFs:",
-        "a PDF on a website you allowed in the settings is fetched by the extension from that website itself, with your existing session, to show it in its own viewer. A PDF you open yourself stays on your device."
+        "a PDF on a website you allowed in the settings is fetched by the extension from that website itself, with your existing session, to show it in its own viewer. A PDF you open yourself stays on your device. Its name is shown as the title of the tab, and Chrome keeps that title in your history, as it does for every page."
       ],
       [
         "Text in images:",
@@ -94,11 +94,11 @@
       ],
       [
         "Settings:",
-        "the websites you allowed, your pronunciation list, the chosen voice and speed and the position of the toolbar are saved on your device, in the extension's own storage. A website cannot read them. They do not leave your device. If you remove the extension, they are deleted."
+        "the websites you allowed, your pronunciation list, the display language, the voice chosen for each language, your choice about online voices, the speed and the position of the toolbar are saved on your device, in the extension's own storage. A website cannot read them. They do not leave your device. If you remove the extension, they are deleted."
       ]
     ],
     "toegang": "Access to websites",
-    "toegangTekst": "The extension only asks for access to a website if you add it yourself in the settings, or if you click the icon on a page, right-click or use a keyboard shortcut. If you turn on the option to keep the toolbar open on every website, the extension asks for access to all websites. Even then, it only comes into a tab where you opened the toolbar. It then reads the text of that page in order to read it aloud. That text is not saved, and is only sent if you use an online voice yourself.",
+    "toegangTekst": "The extension only asks for access to a website if you add it yourself in the settings, or if you click the icon on a page, right-click or use a keyboard shortcut. If you turn on the option to keep the toolbar open on every website, the extension asks for access to all websites. Even then, it only comes into a tab where you opened the toolbar, and into new tabs you open from there. It then reads the text of that page in order to read it aloud. That text is not saved, and is only sent if you use an online voice.",
     "beheerd": "Managed devices",
     "beheerdTekst": "On a device of an organisation, the administrator can set the settings through the Google Admin console. Even then, the extension sends nothing to the administrator or to the developer.",
     "wijziging": "Changes",
@@ -113,16 +113,16 @@
     "h1": "Datenschutz bei Vorleser für PDF und Text",
     "intro": "Vorleser für PDF und Text ist eine Erweiterung für Google Chrome, die Texte, PDFs und Bilder vorliest. Hier erfahren Sie, was die Erweiterung mit Ihren Daten macht.",
     "verzamelt": "Was die Erweiterung erfasst",
-    "niets": "Nichts. Die Erweiterung erfasst keine personenbezogenen Daten, verfolgt nicht, welche Websites Sie besuchen, und sendet nichts an den Entwickler. Nur wenn Sie Online-Stimmen selbst einschalten, geht der Text, den Sie vorlesen lassen, an den Anbieter dieser Stimme. Es gibt kein Konto, keine Werbung und keine Nutzungsanalyse.",
+    "niets": "Nichts. Die Erweiterung erfasst keine personenbezogenen Daten, verfolgt nicht, welche Websites Sie besuchen, und sendet nichts an den Entwickler. Nur wenn Sie oder der Administrator Ihres Geräts Online-Stimmen einschalten, geht der Text, den Sie vorlesen lassen, an den Anbieter dieser Stimme. Es gibt kein Konto, keine Werbung und keine Nutzungsanalyse.",
     "toestel": "Was auf Ihrem Gerät geschieht",
     "punten": [
       [
         "Vorlesen:",
-        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (zum Beispiel eine Stimme von Windows, ChromeOS oder macOS, die Chrome weitergibt). Einige Stimmen arbeiten online, etwa ein Teil der Stimmen von Google. Die Erweiterung nutzt sie nur, wenn Sie das selbst in den Einstellungen einschalten; dann geht der Text an den Anbieter dieser Stimme. Standardmäßig bleibt der Text auf Ihrem Gerät. Ob eine Stimme online arbeitet, meldet die Stimme selbst an Chrome. Sie wählen die Stimme selbst in der Leiste."
+        "der Text, den Sie vorlesen lassen, geht an die Stimme Ihres eigenen Geräts (zum Beispiel eine Stimme von Windows, ChromeOS oder macOS, die Chrome weitergibt). Einige Stimmen arbeiten online, etwa ein Teil der Stimmen von Google. Die Erweiterung nutzt sie nur, wenn Sie das selbst in den Einstellungen einschalten oder der Administrator Ihres Geräts das tut; dann geht der Text an den Anbieter dieser Stimme. Standardmäßig bleibt der Text auf Ihrem Gerät. Ob eine Stimme online arbeitet, meldet die Stimme selbst an Chrome. Sie wählen die Stimme selbst in der Leiste."
       ],
       [
         "PDFs:",
-        "ein PDF auf einer Website, die Sie in den Einstellungen erlaubt haben, holt die Erweiterung bei dieser Website selbst ab, mit Ihrer bestehenden Sitzung, um es im eigenen Betrachter anzuzeigen. Ein PDF, das Sie selbst öffnen, bleibt auf Ihrem Gerät."
+        "ein PDF auf einer Website, die Sie in den Einstellungen erlaubt haben, holt die Erweiterung bei dieser Website selbst ab, mit Ihrer bestehenden Sitzung, um es im eigenen Betrachter anzuzeigen. Ein PDF, das Sie selbst öffnen, bleibt auf Ihrem Gerät. Sein Name steht als Titel im Tab, und Chrome speichert diesen Titel in Ihrem Verlauf, wie bei jeder Seite."
       ],
       [
         "Text in Bildern:",
@@ -130,11 +130,11 @@
       ],
       [
         "Einstellungen:",
-        "die Websites, die Sie erlaubt haben, Ihre Aussprachliste, die gewählte Stimme und Geschwindigkeit und die Position der Leiste werden auf Ihrem Gerät gespeichert, im Speicher der Erweiterung. Eine Website kann sie nicht lesen. Sie verlassen Ihr Gerät nicht. Wenn Sie die Erweiterung entfernen, werden sie gelöscht."
+        "die Websites, die Sie erlaubt haben, Ihre Ausspracheliste, die Anzeigesprache, die gewählte Stimme pro Sprache, Ihre Wahl zu Online-Stimmen, die Geschwindigkeit und die Position der Leiste werden auf Ihrem Gerät gespeichert, im Speicher der Erweiterung. Eine Website kann sie nicht lesen. Sie verlassen Ihr Gerät nicht. Wenn Sie die Erweiterung entfernen, werden sie gelöscht."
       ]
     ],
     "toegang": "Zugriff auf Websites",
-    "toegangTekst": "Die Erweiterung fragt nur dann nach Zugriff auf eine Website, wenn Sie diese selbst in den Einstellungen hinzufügen oder auf einer Seite auf das Symbol klicken, mit der rechten Maustaste klicken oder ein Tastenkürzel verwenden. Wenn Sie selbst einschalten, dass die Leiste auf jeder Website offen bleibt, fragt die Erweiterung nach Zugriff auf alle Websites. Auch dann kommt sie nur in einen Tab, in dem Sie die Leiste geöffnet haben. Dann liest sie den Text dieser Seite, um ihn vorzulesen. Dieser Text wird nicht gespeichert und nur gesendet, wenn Sie selbst eine Online-Stimme verwenden.",
+    "toegangTekst": "Die Erweiterung fragt nur dann nach Zugriff auf eine Website, wenn Sie diese selbst in den Einstellungen hinzufügen oder auf einer Seite auf das Symbol klicken, mit der rechten Maustaste klicken oder ein Tastenkürzel verwenden. Wenn Sie selbst einschalten, dass die Leiste auf jeder Website offen bleibt, fragt die Erweiterung nach Zugriff auf alle Websites. Auch dann kommt sie nur in einen Tab, in dem Sie die Leiste geöffnet haben, und in neue Tabs, die Sie von dort aus öffnen. Dann liest sie den Text dieser Seite, um ihn vorzulesen. Dieser Text wird nicht gespeichert und nur gesendet, wenn Sie eine Online-Stimme verwenden.",
     "beheerd": "Verwaltete Geräte",
     "beheerdTekst": "Auf einem Gerät einer Organisation kann der Administrator die Einstellungen über die Google Admin-Konsole festlegen. Auch dann sendet die Erweiterung nichts an den Administrator oder an den Entwickler.",
     "wijziging": "Änderungen",
@@ -149,16 +149,16 @@
     "h1": "Privacidad de Lector de PDF y texto",
     "intro": "Lector de PDF y texto es una extensión para Google Chrome que lee en voz alta textos, PDF e imágenes. Aquí puede leer qué hace la extensión con sus datos.",
     "verzamelt": "Qué recopila la extensión",
-    "niets": "Nada. La extensión no recopila datos personales, no registra qué sitios web visita y no envía nada al desarrollador. Solo si usted activa las voces en línea, el texto que escucha se envía al proveedor de esa voz. No hay cuenta, ni publicidad, ni análisis de uso.",
+    "niets": "Nada. La extensión no recopila datos personales, no registra qué sitios web visita y no envía nada al desarrollador. Solo si usted o el administrador de su dispositivo activa las voces en línea, el texto que escucha se envía al proveedor de esa voz. No hay cuenta, ni publicidad, ni análisis de uso.",
     "toestel": "Qué ocurre en su dispositivo",
     "punten": [
       [
         "Lectura en voz alta:",
-        "el texto que hace leer va a la voz de su propio dispositivo (por ejemplo una voz de Windows, ChromeOS o macOS, que Chrome transmite). Algunas voces funcionan en línea, como parte de las voces de Google. La extensión solo las usa si usted lo activa en la configuración; en ese caso el texto va al proveedor de esa voz. Por defecto, el texto se queda en su dispositivo. Es la propia voz la que indica a Chrome si funciona en línea. Usted elige la voz en la barra."
+        "el texto que hace leer va a la voz de su propio dispositivo (por ejemplo una voz de Windows, ChromeOS o macOS, que Chrome transmite). Algunas voces funcionan en línea, como parte de las voces de Google. La extensión solo las usa si usted lo activa en la configuración, o si lo hace el administrador de su dispositivo; en ese caso el texto va al proveedor de esa voz. Por defecto, el texto se queda en su dispositivo. Es la propia voz la que indica a Chrome si funciona en línea. Usted elige la voz en la barra."
       ],
       [
         "PDF:",
-        "un PDF en un sitio web que usted permitió en la configuración lo descarga la extensión desde ese mismo sitio, con su sesión actual, para mostrarlo en su propio visor. Un PDF que usted abre se queda en su dispositivo."
+        "un PDF en un sitio web que usted permitió en la configuración lo descarga la extensión desde ese mismo sitio, con su sesión actual, para mostrarlo en su propio visor. Un PDF que usted abre se queda en su dispositivo. Su nombre aparece como título de la pestaña, y Chrome guarda ese título en su historial, como con cualquier página."
       ],
       [
         "Texto en imágenes:",
@@ -166,11 +166,11 @@
       ],
       [
         "Configuración:",
-        "los sitios web que permitió, su lista de pronunciación, la voz y la velocidad elegidas y la posición de la barra se guardan en su dispositivo, en el almacenamiento de la extensión. Un sitio web no puede leerlos. No salen de su dispositivo. Si elimina la extensión, desaparecen."
+        "los sitios web que permitió, su lista de pronunciación, el idioma de la pantalla, la voz elegida para cada idioma, su elección sobre las voces en línea, la velocidad y la posición de la barra se guardan en su dispositivo, en el almacenamiento de la extensión. Un sitio web no puede leerlos. No salen de su dispositivo. Si elimina la extensión, desaparecen."
       ]
     ],
     "toegang": "Acceso a sitios web",
-    "toegangTekst": "La extensión solo pide acceso a un sitio web si usted lo añade en la configuración, o si en una página hace clic en el icono, hace clic con el botón derecho o usa un atajo de teclado. Si usted activa que la barra siga abierta en todos los sitios web, la extensión pide acceso a todos los sitios web. Incluso entonces, solo entra en una pestaña en la que usted haya abierto la barra. Entonces lee el texto de esa página para leerlo en voz alta. Ese texto no se guarda, y solo se envía si usted usa una voz en línea.",
+    "toegangTekst": "La extensión solo pide acceso a un sitio web si usted lo añade en la configuración, o si en una página hace clic en el icono, hace clic con el botón derecho o usa un atajo de teclado. Si usted activa que la barra siga abierta en todos los sitios web, la extensión pide acceso a todos los sitios web. Incluso entonces, solo entra en una pestaña en la que usted haya abierto la barra, y en las pestañas nuevas que abra desde ella. Entonces lee el texto de esa página para leerlo en voz alta. Ese texto no se guarda, y solo se envía si usted usa una voz en línea.",
     "beheerd": "Dispositivos gestionados",
     "beheerdTekst": "En un dispositivo de una organización, el administrador puede fijar la configuración mediante la Consola de administración de Google. Incluso entonces, la extensión no envía nada al administrador ni al desarrollador.",
     "wijziging": "Cambios",
